@@ -5,5 +5,5 @@
 * Code cleanup
 * Add comments to modified external files like the modified GifLib source
 * Refactoring
-* Fill the issue tracker
+* <strike>Fill the issue tracker</strike>
 * Release of version 0.4.4
