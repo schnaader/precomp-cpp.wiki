@@ -1,5 +1,7 @@
-# Current roadmap (upcoming version: 0.4.7)
+# Current roadmap (upcoming version: 0.4.8)
 
-* <strike>Difflate, universal zlib recompression that works on all zlib streams (see issue #21)</strike>
-* Implement new formats
 * Refactoring and code clean-up
+* Update documentation (readme, wiki)
+* Unit tests
+* Detection and handling of corrupted .pcf files (see [#66](https://github.com/schnaader/precomp-cpp/issues/66))
+* Multithreading for `-r`
